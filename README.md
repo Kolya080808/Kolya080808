@@ -73,6 +73,7 @@ I have an account on [TryHackMe](https://tryhackme.com/r/p/Kolya080808), [picoCT
 
 ##### Research and bug bounty
 
+- Listed in the [ASUS Hall of Fame](<https://www.asus.com/security-advisory#hof:~:text=Nikolay%20Kravtsov%20(%40bezhopasnik)>) in November 2026.
 - Top hacker at Rambler&Co ([link](https://bugbounty.standoff365.com/programs/portal_rambler?tab=4) - currently in 2nd place) 25/26
 - I was the first to create an independent PoC for CVE-2026-97332 ([link](https://www.cve.org/CVERecord?id=CVE-2026-97332) - link in References)
 - I contributed to the research and registration of several CVEs ([link](https://www.cve.org/CVERecord/SearchResults?query=kolya080808) - listed in the credits of six CVEs so far).
